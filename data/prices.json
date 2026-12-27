@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:57:29.813276+00:00",
+  "updated_at": "2026-12-27T13:10:35.432880+00:00",
   "status": "updated_mimit_csv_daily",
   "fuel": {
     "benzina": 1.869,
@@ -15,8 +15,8 @@
     "source": "https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv",
     "frequency": "daily_csv_raw",
     "samples": {
-      "benzina": 20545,
-      "gasolio": 25584,
+      "benzina": 20541,
+      "gasolio": 25578,
       "gpl": 4716,
       "metano": 1576
     },
